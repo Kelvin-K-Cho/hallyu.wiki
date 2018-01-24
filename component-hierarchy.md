@@ -1,10 +1,10 @@
 # General
 
-• App
- ◦ Albums
- ◦ Main Page
-  ☐ Sign Up
-  ☐ Log In
+* • App
+*  ◦ Albums
+*  ◦ Main Page
+*   ☐ Sign Up
+*   ☐ Log In
 
 https://wireframe.cc/jJDfaW
 
