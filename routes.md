@@ -17,7 +17,7 @@
 + `GET /api/users`
 + `POST /api/users`
 
-### `chirps`
+### `stations`
 + `GET /api/stations`
 + `GET /api/stations/:id`
 + `POST /api/stations`
