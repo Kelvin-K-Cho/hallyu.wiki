@@ -4,9 +4,9 @@ Welcome to the hallyu wiki!
 
 [Hallyu Heroku]() (TBD)
 
-+ [MVP list](mvp-list)
++ [Component Hierarchy](component-hierarchy)
 + [Schema](schema)
++ [MVP list](mvp-list)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
