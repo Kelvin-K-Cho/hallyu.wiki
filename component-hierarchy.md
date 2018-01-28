@@ -1,7 +1,7 @@
 ## General
 + `App`
   + `NavBar`
-  + `StationsContainer
+  + `StationsContainer`
   + `MainPage`
   + `Footer`
     + `Thumbs Down`
