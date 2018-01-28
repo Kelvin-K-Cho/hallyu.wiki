@@ -13,18 +13,18 @@ The following list outlines the Minimum Viable Product items required to make a 
 
    + Allow users to create a new account or login to view the application.
 
-**4. Database Setup (2 day)**
-
-   + Ensure backend has functional music through outside hosting.
-
-**5. Stations (2 days)**
+**4. Stations (2 days)**
 
    + Users can create/view/delete their stations.
 
-**6. Songs (2 days)**
+**5. Songs (2 days)**
 
    + Users can play/pause/repeat/skip songs found on their stations.
 
-**7. Likes/Dislikes (2 days)**
+**6. Likes/Dislikes (2 days)**
 
    + Users can personalize their stations through likes/dislikes.
+
+**7. Database Setup (2 day)**
+
+   + Ensure backend has functional music through outside hosting.
