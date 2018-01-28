@@ -1,27 +1,33 @@
-# General
+## General
++ `App`
+  + `NavBar`
+  + `StationsContainer
+  + `MainPage`
+  + `Footer`
+    + `Thumbs Down`
+    + `Repeat`
+    + `Pause`
+    + `Skip`
+    + `Thumbs Up`
 
-* • App
-*   ◦ Albums
-*   ◦ Main Page
-*    ☐ Sign Up
-*    ☐ Log In
+## Session Form
++ `SessionFormContainer`
+  + `SessionForm`
 
-https://wireframe.cc/jJDfaW
+## Dashboard / Profile
++ `ProfileIndexContainer`
 
-# Dashboard
+## Stations Show
++ `StationShowIndexContainer`
+  + `StationIndex`
+    + `StationIndexItem`
 
-* • StationContainer
-*  ◦ StationIndex
-*  ◦ Create Station Bar
-*  ◦ Song
-*   ☐ Title
-*   ☐ Band
-*   ☐ Album
-*  ◦ Footer
-*   ☐ Thumbs Down
-*   ☐ Repeat
-*   ☐ Pause
-*   ☐ Fast Forward
-*   ☐ Thumbs Up
+## Songs Show
++ `SongShowIndexContainer`
+  + `SongIndex`
+    + `SongIndexItem`
 
-https://wireframe.cc/7T3aVf
+## Station Create
++ `StationCreateContainer`
+  + `StationIndex`
+    + `StationIndexItem`
