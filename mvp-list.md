@@ -8,12 +8,12 @@ The following list outlines the Minimum Viable Product items required to make a 
 1. A production README (0.5 days)
 2. Hosting on Heroku (0.5 days)
 3. New account creation, login, and guest/demo login (2 days)
- + Allow users to create a new account or login to view the application.
+   + Allow users to create a new account or login to view the application.
 4. Database Setup (2 day)
- + Ensure backend has functional music through outside hosting.
+   + Ensure backend has functional music through outside hosting.
 5. Stations (2 days)
- + Users can create/view/delete their stations.
+   + Users can create/view/delete their stations.
 6. Songs (2 days)
- + Users can play/pause/repeat/skip songs found on their stations.
+   + Users can play/pause/repeat/skip songs found on their stations.
 7. Likes/Dislikes (2 days)
- + Users can personalize their stations through likes/dislikes.
+   + Users can personalize their stations through likes/dislikes.
