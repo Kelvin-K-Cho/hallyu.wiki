@@ -68,7 +68,7 @@
 | user_id         | integer       | not null, foreign key     |
 | value           | integer       | not null                  |
 | likeable_id     | integer       | not null, foreign key     |
-| likeable_type   | integer       | not null, foreign key     |
+| likeable_type   | string        | not null                  |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
