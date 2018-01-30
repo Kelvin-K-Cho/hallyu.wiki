@@ -10,7 +10,6 @@
 | postal_code     | integer       | null                      |
 | password_digest | string        | not null                  |
 | session_token   | string        | not null, unique          |
-| image_url       | string        | not null                  |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
@@ -67,18 +66,9 @@
 | --------------- |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
 | user_id         | integer       | not null, foreign key     |
-| track_id        | integer       | not null, foreign key     |
-| created_at      | datetime      | not null                  |
-| updated_at      | datetime      | not null                  |
-
-
-# dislikes
-
-| column name     | data type     | details                   |
-| --------------- |:-------------:| -------------------------:|
-| id              | integer       | not null, primary key     |
-| user_id         | integer       | not null, foreign key     |
-| track_id        | integer       | not null, foreign key     |
+| value           | integer       | not null                  |
+| likeable_id     | integer       | not null, foreign key     |
+| likeable_type   | integer       | not null, foreign key     |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
