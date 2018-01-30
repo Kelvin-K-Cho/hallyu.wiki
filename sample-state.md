@@ -50,13 +50,13 @@
         id: 1,
         name: "twice",
         description: "n/a",
-        image_url: https://i.imgur.com/fxWXKRi.jpg
+        image_url: "https://i.imgur.com/fxWXKRi.jpg"
       },
       2: {
         id: 2,
         name: "gfriend",
         description: "n/a",
-        image_url: https://i.imgur.com/pASCUFP.jpg
+        image_url: "https://i.imgur.com/pASCUFP.jpg"
       }
     },
     albums: {
