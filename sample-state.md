@@ -9,7 +9,8 @@
         gender: "female",
         birth_year: 1996,
         postal_code: 00000,
-        image_url: "https://i.imgur.com/1kEhOLg.jpg"
+        image_url: "https://i.imgur.com/1kEhOLg.jpg",
+        stations_id: 1
       },
       2: {
         id: 2,
@@ -19,6 +20,7 @@
         birth_year: 1996,
         postal_code: 00000,
         image_url: "https://i.imgur.com/lMixsWT.jpg"
+        stations_id: 2
       },
       3: {
         id: 3,
@@ -35,15 +37,13 @@
         id: 1,
         name: "twice",
         description: "n/a",
-        image_url: https://i.imgur.com/fxWXKRi.jpg
-        user_id: [1,2,3]
+        image_url: "https://i.imgur.com/fxWXKRi.jpg"
       },
       2: {
         id: 2,
         name: "gfriend",
         description: "n/a",
-        image_url: https://i.imgur.com/pASCUFP.jpg
-        user_id: [1,2]
+        image_url: "https://i.imgur.com/pASCUFP.jpg"
       },
     },
     bands: {
