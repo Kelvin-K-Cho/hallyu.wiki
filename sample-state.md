@@ -10,7 +10,7 @@
         birth_year: 1996,
         postal_code: 00000,
         image_url: "https://i.imgur.com/1kEhOLg.jpg",
-        stations_id: 1
+        stations_id: [1,2]
       },
       2: {
         id: 2,
@@ -20,7 +20,6 @@
         birth_year: 1996,
         postal_code: 00000,
         image_url: "https://i.imgur.com/lMixsWT.jpg"
-        stations_id: 2
       },
       3: {
         id: 3,
