@@ -51,12 +51,14 @@
         name: "twice",
         description: "n/a",
         image_url: "https://i.imgur.com/fxWXKRi.jpg"
+        albums_id: [1,2]
       },
       2: {
         id: 2,
         name: "gfriend",
         description: "n/a",
         image_url: "https://i.imgur.com/pASCUFP.jpg"
+        albums_id: 3
       }
     },
     albums: {
@@ -65,21 +67,21 @@
         name: "Page Two",
         release_year: 2016,
         image_url: "http://i.imgur.com/4yBxXZH.jpg"
-        band_id: 1
+        track_ids: 1
       },
       2: {
         id: 2,
         name: "Twicecoaster: Lane 1",
         release_year: 2016,
         image_url: "https://www.allkpop.com/upload/2016/10/af_org/twice_1477605131_af_org.jpg"
-        band_id: 1
+        track_ids: [2,3]
       },
       3: {
         id: 3,
         name: "LOL",
         release_year: 2016,
         image_url: "https://www.allkpop.com/upload/2016/07/af_org/g-friend_1467613100_af_org.jpg"
-        band_id: 2
+        track_ids: 4
       }
     },
     tracks: {
@@ -89,7 +91,6 @@
         lyrics: "n/a",
         ord: 1,
         image_url: "https://0.soompi.io/wp-content/uploads/2016/04/05035930/twice-cheer-up-all.jpg"
-        album_id: 1
       },
       2: {
         id: 2,
@@ -97,7 +98,6 @@
         lyrics: "n/a",
         ord: 1,
         image_url: "http://channel-korea.com/wp-content/uploads/2017/07/TWICETT.jpg"
-        album_id: 2
       },
       3: {
         id: 3,
@@ -105,7 +105,6 @@
         lyrics: "n/a",
         ord: 2,
         image_url: "https://www.sbs.com.au/popasia/sites/sbs.com.au.popasia/files/twice-8.jpg"
-        album_id: 2
       },
       4: {
         id: 4,
@@ -113,7 +112,6 @@
         lyrics: "n/a",
         ord: 3,
         image_url: "https://0.soompi.io/wp-content/uploads/2016/07/05070117/gfriend1.png"
-        album_id: 3
       },
     },
   }
