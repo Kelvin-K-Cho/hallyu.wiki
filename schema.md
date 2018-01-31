@@ -40,7 +40,7 @@
 | column name     | data type     | details                   |
 | --------------- |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
-| album_name      | string        | not null, unique, indexed |
+| album_name      | string        | not null, indexed         |
 | release_year    | integer       | not null                  |
 | image_url       | string        | not null                  |
 | created_at      | datetime      | not null                  |
@@ -52,7 +52,7 @@
 | column name     | data type     | details                   |
 | --------------- |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
-| title           | string        | not null, unique, indexed |
+| title           | string        | not null, indexed         |
 | lyrics          | text          | null                      |
 | ord             | integer       | not null                  |
 | image_url       | string        | not null                  |
