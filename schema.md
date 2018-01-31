@@ -30,7 +30,7 @@
 | column name     | data type     | details                   |
 | --------------- |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
-| band_name       | string        | not null, unique, indexed |
+| band_name       | string        | not null, indexed         |
 | image_url       | string        | not null                  |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
