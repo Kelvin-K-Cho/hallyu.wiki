@@ -2,7 +2,7 @@ Welcome to the hallyu wiki!
 
 #Hallyu Proposal
 
-[Hallyu Heroku](https://hallyu.herokuapp.com/#/) (TBD)
+[Hallyu Heroku](https://hallyu.herokuapp.com/#/) (Currently Live!)
 
 + [Component Hierarchy](component-hierarchy)
 + [Schema](schema)
